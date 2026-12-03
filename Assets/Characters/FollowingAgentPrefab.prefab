@@ -70,6 +70,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::FormationFollower
   leader: {fileID: 0}
   formationOffset: {x: 0, y: 0, z: -3}
+  repathInterval: 0.15
+  navMeshSearchRadius: 2
+  destinationUpdateDistance: 0.25
   matchLeaderRotation: 1
   rotationSpeed: 360
 --- !u!1001 &2971311515398723306

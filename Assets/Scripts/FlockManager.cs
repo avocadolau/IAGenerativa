@@ -128,7 +128,6 @@ public sealed class FlockManager : MonoBehaviour
         }
     }
 
-    // Adapted from gameAIUnity/mv/demos/flocking.unitypackage (Flock.FlockingRules).
     private Vector3 ApplyFlockingRules(int index)
     {
         Vector3 position = positions[index];
@@ -148,7 +147,7 @@ public sealed class FlockManager : MonoBehaviour
 
             cohesion += positions[i];
             alignment += directions[i] * desiredVelocities[i].magnitude;
-            // Repel neighbours and keep the inverse-distance force finite at very short distances.
+            // separación para que no choquen entre ellos
             separation -= offset / Mathf.Max(squaredDistance, 0.04f);
             neighbourCount++;
         }

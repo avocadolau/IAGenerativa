@@ -6,15 +6,12 @@ using UnityEngine.AI;
 public sealed class FormationFollower : MonoBehaviour
 {
     [SerializeField] private Transform leader;
-
-    [Tooltip("Position relative to the leader: X right, Y up, Z forward.")]
     [SerializeField] private Vector3 formationOffset = new Vector3(0f, 0f, -3f);
 
     [SerializeField, Min(0.01f)] private float repathInterval = 0.15f;
     [SerializeField, Min(0.01f)] private float navMeshSearchRadius = 2f;
     [SerializeField, Min(0.01f)] private float destinationUpdateDistance = 0.25f;
 
-    [Tooltip("Match the leader's facing direction after coming to a stop.")]
     [SerializeField] private bool matchLeaderRotation = true;
     [SerializeField, Min(0f)] private float rotationSpeed = 360f;
 
